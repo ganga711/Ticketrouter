@@ -120,6 +120,6 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository }}:latest
-            ghcr.io/${{ github.repository }}:${{ github.sha }}
+            ghcr.io/ganga711/ticketrouter:latest
+            ghcr.io/ganga711/ticketrouter:${{ github.sha }}
 
